@@ -8,7 +8,7 @@
     "tags": [
       "Android",
       "英语启蒙",
-      "开源"
+      "本地学习"
     ],
     "theme": "ikb"
   },
@@ -24,21 +24,16 @@
       "label": "推荐设备"
     },
     {
-      "type": "highlight",
-      "line": 22,
-      "label": "开源"
-    },
-    {
       "type": "gallery",
       "lines": [
+        26,
+        27,
         28,
         29,
         30,
         31,
         32,
-        33,
-        34,
-        35
+        33
       ],
       "items": [
         {
@@ -78,15 +73,15 @@
     {
       "type": "process",
       "lines": [
+        37,
+        38,
         39,
-        40,
-        41,
-        42
+        40
       ],
       "items": [
         {
           "title": "下载最新 APK",
-          "desc": "前往 Releases 下载 QinEnglish-1.1.1-release-signed.apk"
+          "desc": "从下方网盘下载 QinEnglish-1.1.1-release-signed.apk"
         },
         {
           "title": "允许安装",
@@ -104,17 +99,12 @@
     },
     {
       "type": "highlight",
-      "line": 44,
+      "line": 42,
       "label": "安装要求"
     },
     {
       "type": "highlight",
-      "line": 70,
-      "label": "下载"
-    },
-    {
-      "type": "highlight",
-      "line": 72,
+      "line": 67,
       "label": "网盘下载"
     }
   ]
