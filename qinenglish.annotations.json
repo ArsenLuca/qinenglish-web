@@ -24,16 +24,21 @@
       "label": "推荐设备"
     },
     {
+      "type": "highlight",
+      "line": 22,
+      "label": "开源"
+    },
+    {
       "type": "gallery",
       "lines": [
-        26,
-        27,
         28,
         29,
         30,
         31,
         32,
-        33
+        33,
+        34,
+        35
       ],
       "items": [
         {
@@ -73,10 +78,10 @@
     {
       "type": "process",
       "lines": [
-        37,
-        38,
         39,
-        40
+        40,
+        41,
+        42
       ],
       "items": [
         {
@@ -99,13 +104,18 @@
     },
     {
       "type": "highlight",
-      "line": 42,
+      "line": 44,
       "label": "安装要求"
     },
     {
       "type": "highlight",
-      "line": 68,
+      "line": 70,
       "label": "下载"
+    },
+    {
+      "type": "highlight",
+      "line": 72,
+      "label": "网盘下载"
     }
   ]
 }

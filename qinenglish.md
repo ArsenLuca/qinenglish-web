@@ -19,6 +19,8 @@ status: v1.1.1
 - 原生轻量：纯 Java + 自绘界面，安装包仅约 4.2 MB
 - 全龄友好：大按钮、大字号，孩子独立操作，家长用密码管理
 
+**开源：项目源码托管在 GitHub，欢迎 Star、Fork 与参与：[github.com/ArsenLuca/QinEnglish](https://github.com/ArsenLuca/QinEnglish)。**
+
 ## 功能特性
 
 沁.英语 围绕「每日学习」设计了几个相互配合的模块：
@@ -63,6 +65,8 @@ status: v1.1.1
 | 最新版本 | v1.1.1 |
 | 安装包 | QinEnglish-1.1.1-release-signed.apk（约 4.2 MB） |
 | 最低系统 | Android 13（API 33） |
-| 下载地址 | [下载最新 APK](https://github.com/ArsenLuca/QinEnglish/releases/latest/download/QinEnglish-1.1.1-release-signed.apk) |
+| GitHub 直链 | [下载最新 APK](https://github.com/ArsenLuca/QinEnglish/releases/latest/download/QinEnglish-1.1.1-release-signed.apk) |
 
 **下载最新版 v1.1.1：[下载最新 APK](https://github.com/ArsenLuca/QinEnglish/releases/latest/download/QinEnglish-1.1.1-release-signed.apk)。**
+
+**网盘下载：[夸克网盘](https://pan.quark.cn/s/90f8c1369630) · [百度网盘](https://pan.baidu.com/s/1U0yLi8Rl833gPm3R4BU2UA?pwd=1234)（提取码：1234）。**
